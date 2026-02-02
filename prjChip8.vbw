@@ -1,0 +1,5 @@
+frmMain = 110, 145, 1073, 537, C, 44, 58, 1007, 450, C
+modMain = 44, 58, 1007, 450, C
+modChip8 = 66, 87, 1029, 479, C
+modBeeper = 22, 29, 985, 421, C
+modResources = 0, 0, 0, 0, C
